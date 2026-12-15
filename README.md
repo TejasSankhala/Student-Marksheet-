@@ -31,3 +31,11 @@ A simple Student Marksheet Generator developed using C Programming.
 
 ## Author
 Tejas Sankhala
+
+## Output
+
+### Screenshot 1
+![Output 1](output%201.PNG)
+
+### Screenshot 2
+![Output 2](output%202.PNG)
