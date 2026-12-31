@@ -21,7 +21,7 @@ int main() {
     printf("\n                    ENTER THE MARKS OF EACH SUBJECTS  \n");
     
     printf("________________________________________________________________________________________\n");
-if (
+
     printf("\nENGLISH: ");
     scanf("%f",&e);
     printf("\nHINDI: ");
@@ -33,7 +33,7 @@ if (
     printf("\nMATHEMATICS: ");
     scanf("%f",&m);
 
-    if(e<0 && h<0 && s<0 && sst<0 && m<0 )
+    if(e<0 || e>100 || h<0 || h>100 ||  s<0 || s>100  || sst<0 || sst>100 || m<0 || m>100 )
     {
         printf("\nINVALID MARKS\n");
         return 0;
@@ -65,22 +65,22 @@ if (
         printf("\nGRADE - A\n");
     }
 
-    else if(percentage>=70 && percentage<79)
+    else if(percentage>=70 && percentage<80)
     {
         printf("\nGRADE - B+\n");
     }
 
-    else if(percentage>=60 && percentage<69)
+    else if(percentage>=60 && percentage<70)
     {
         printf("\nGRADE - B\n");
     }
 
-    else if(percentage>=50 && percentage<59)
+    else if(percentage>=50 && percentage<60)
     {
         printf("\nGRADE - C\n");
     }
 
-    else if(percentage>=40 && percentage<49)
+    else if(percentage>=40 && percentage<50)
     {
         printf("\nGRADE - D\n");
     }
