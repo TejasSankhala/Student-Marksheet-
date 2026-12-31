@@ -21,8 +21,8 @@ int main() {
     printf("\n                    ENTER THE MARKS OF EACH SUBJECTS  \n");
     
     printf("________________________________________________________________________________________\n");
-
-    printf("\nENGLUSH: ");
+if (
+    printf("\nENGLISH: ");
     scanf("%f",&e);
     printf("\nHINDI: ");
     scanf("%f",&h);
@@ -30,8 +30,14 @@ int main() {
     scanf("%f",&s);
     printf("\nSOCIAL SCIENCE: ");
     scanf("%f",&sst);
-    printf("\nMATHAMATICS: ");
+    printf("\nMATHEMATICS: ");
     scanf("%f",&m);
+
+    if(e<0 && h<0 && s<0 && sst<0 && m<0 )
+    {
+        printf("\nINVALID MARKS\n");
+        return 0;
+        }
 
     printf("________________________________________________________________________________________\n");
 
