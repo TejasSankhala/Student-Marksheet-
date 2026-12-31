@@ -54,27 +54,27 @@ int main() {
         printf("\nGRADE - A+\n");
     }
 
-    else if(percentage>=80 && percentage<=89)
+    else if(percentage>=80 && percentage<90)
     {
         printf("\nGRADE - A\n");
     }
 
-    else if(percentage>=70 && percentage<=79)
+    else if(percentage>=70 && percentage<79)
     {
         printf("\nGRADE - B+\n");
     }
 
-    else if(percentage>=60 && percentage<=69)
+    else if(percentage>=60 && percentage<69)
     {
         printf("\nGRADE - B\n");
     }
 
-    else if(percentage>=50 && percentage<=59)
+    else if(percentage>=50 && percentage<59)
     {
         printf("\nGRADE - C\n");
     }
 
-    else if(percentage>=40 && percentage<=49)
+    else if(percentage>=40 && percentage<49)
     {
         printf("\nGRADE - D\n");
     }
